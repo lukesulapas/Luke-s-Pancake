@@ -1,18 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Luke’s Pancake | Fresh pancakes on wheels in Bukidnon</title>
-  <meta name="description" content="Luke’s Pancake is a food truck in Bukidnon serving made-to-order pancakes with Filipino flavors. See the menu, find the truck, and pre-order for pickup.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <title>Luke’s Pancake</title>
   <link rel="stylesheet" href="css/style.css">
-</head> 
+</head>
 <body>
-
-
   <header>
     <div class="container navbar">
       <a class="logo" href="#home">Luke’s Pancake</a>
@@ -29,409 +21,247 @@
       </nav>
     </div>
   </header>
-
-
   <main>
     <section class="hero" id="home">
       <div class="container hero-grid">
         <div>
           <h1>Hot pancakes, <span>parked near you.</span></h1>
-          <p>Soft stacks cooked the moment you order, with Filipino flavors like ube, mango, and Bukidnon sweet corn. See where the truck is today, then order ahead and skip the line.</p>
+          <p>Made-to-order pancakes in Bukidnon with ube, mango, and sweet corn.</p>
           <div class="hero-buttons">
             <a class="btn" href="#order">Order now</a>
             <a class="btn btn-outline" href="#truck">Find the truck</a>
           </div>
         </div>
         <div class="hero-image-box">
-          <img src="image/asda.jpeg" alt="A stack of purple ube pancakes covered in cream and ube powder">
-          <div class="badge">Made to order</div>
+          <img src="image/asda.jpeg" alt="Ube pancakes">
         </div>
       </div>
     </section>
-
-    <div class="highlights-strip">
-      <div class="container">
-        <span>Pre-order for pickup</span>
-        <span>Daily truck location</span>
-        <span>Event catering</span>
-        <span>From ₱60</span>
-      </div>
-    </div>
-
     <section id="menu">
       <div class="container">
         <h2>The menu</h2>
-        <p class="section-subtitle">Five stacks, all cooked fresh. Press Add to put one in your pre-order.</p>
-
+        <p class="section-subtitle">Click Select to add pancakes to your order.</p>
         <div class="menu-grid">
           <article class="menu-card">
             <div class="menu-card-image">
-              <img src="image/Classic-Buttermilk-Pancakes-WEB-21.jpg" alt="Buttermilk pancakes with butter, syrup, strawberries, and blueberries">
+              <img src="image/Classic-Buttermilk-Pancakes-WEB-21.jpg" alt="Classic Buttermilk Stack">
               <span class="price-tag">₱60</span>
             </div>
             <div class="menu-card-body">
               <h3>Classic Buttermilk Stack</h3>
-              <p>Three fluffy pancakes with butter and warm syrup.</p>
-              <button class="btn" data-name="Classic Buttermilk Stack" data-price="60">Add</button>
+              <p>Three fluffy pancakes with butter and syrup.</p>
+              <button class="btn add-item" type="button" data-name="Classic Buttermilk Stack" data-price="60">Select</button>
             </div>
           </article>
-
           <article class="menu-card">
             <div class="menu-card-image">
-              <img src="image/Corn-Pancakes-4.jpg" alt="A tall stack of golden sweet corn pancakes" style="object-position: center 30%;">
+              <img src="image/Corn-Pancakes-4.jpg" alt="Sweet Corn Pancake">
               <span class="price-tag">₱75</span>
             </div>
             <div class="menu-card-body">
               <h3>Sweet Corn Pancake</h3>
-              <p>Bukidnon sweet corn cooked right into the batter.</p>
-              <button class="btn" data-name="Sweet Corn Pancake" data-price="75">Add</button>
+              <p>Bukidnon sweet corn in the batter.</p>
+              <button class="btn add-item" type="button" data-name="Sweet Corn Pancake" data-price="75">Select</button>
             </div>
           </article>
-
           <article class="menu-card">
             <div class="menu-card-image">
-              <img src="image/images.jpg" alt="Pancakes topped with banana slices, chocolate chips, and syrup">
+              <img src="image/images.jpg" alt="Banana-Choco">
               <span class="price-tag">₱80</span>
             </div>
             <div class="menu-card-body">
               <h3>Banana-Choco</h3>
-              <p>Sliced banana, chocolate chips, and a drizzle of syrup.</p>
-              <button class="btn" data-name="Banana-Choco" data-price="80">Add</button>
+              <p>Banana slices, chocolate chips, and syrup.</p>
+              <button class="btn add-item" type="button" data-name="Banana-Choco" data-price="80">Select</button>
             </div>
           </article>
-
           <article class="menu-card">
             <div class="menu-card-image">
-              <img src="image/asda.jpeg" alt="Ube pancakes with melted cheese cream">
+              <img src="image/asda.jpeg" alt="Ube-Cheese">
               <span class="price-tag">₱90</span>
             </div>
             <div class="menu-card-body">
               <h3>Ube-Cheese</h3>
-              <p>Purple ube pancakes with a creamy cheese topping.</p>
-              <button class="btn" data-name="Ube-Cheese" data-price="90">Add</button>
+              <p>Ube pancakes with creamy cheese topping.</p>
+              <button class="btn add-item" type="button" data-name="Ube-Cheese" data-price="90">Select</button>
             </div>
           </article>
-
           <article class="menu-card">
             <div class="menu-card-image">
-              <img src="image/Mango-Pancakes-Recipe-Featured.jpg" alt="Pancakes topped with whipped cream and diced mango">
+              <img src="image/Mango-Pancakes-Recipe-Featured.jpg" alt="Mango Cream">
               <span class="price-tag">₱90</span>
             </div>
             <div class="menu-card-body">
               <h3>Mango Cream</h3>
-              <p>Sweet diced mango on a cloud of whipped cream.</p>
-              <button class="btn" data-name="Mango Cream" data-price="90">Add</button>
+              <p>Diced mango on whipped cream.</p>
+              <button class="btn add-item" type="button" data-name="Mango Cream" data-price="90">Select</button>
             </div>
           </article>
         </div>
-
         <div class="addons-box">
           <h3>Add-ons</h3>
           <div class="addon-list">
-            <button class="addon-btn" data-name="Extra Chocolate" data-price="15">Extra Chocolate ₱15</button>
-            <button class="addon-btn" data-name="Grated Cheese" data-price="15">Grated Cheese ₱15</button>
-            <button class="addon-btn" data-name="Whipped Cream" data-price="20">Whipped Cream ₱20</button>
+            <button class="addon-btn add-item" type="button" data-name="Extra Chocolate" data-price="15">Extra Chocolate ₱15</button>
+            <button class="addon-btn add-item" type="button" data-name="Grated Cheese" data-price="15">Grated Cheese ₱15</button>
+            <button class="addon-btn add-item" type="button" data-name="Whipped Cream" data-price="20">Whipped Cream ₱20</button>
           </div>
         </div>
       </div>
     </section>
-
     <section class="order-section" id="order">
       <div class="container two-columns">
         <div>
           <h2>Order ahead, skip the line</h2>
-          <p class="section-subtitle">Add your pancakes, pick a pickup time, and send. We confirm by message, then cook when you arrive.</p>
-
+          <p class="section-subtitle">Pick items and a pickup time.</p>
           <div class="receipt-box">
             <h3>Your order</h3>
-            <ul id="cartList"></ul>
+            <ul id="orderList">
+              <li><span>No items added</span><span>₱0</span></li>
+            </ul>
             <div class="cart-total">
               <span>Total</span>
-              <span id="cartTotal">₱0</span>
+              <span id="orderTotal">₱0</span>
             </div>
-            <button class="btn btn-purple" id="clearCartBtn" type="button">Clear order</button>
+            <button class="btn btn-purple" id="clearOrder" type="button">Clear order</button>
           </div>
         </div>
-
-        <form id="orderForm" novalidate>
-          <label for="customerName">
-            Your name
-            <input id="customerName" type="text" autocomplete="name" required>
+        <form id="orderForm">
+          <label for="customerName">Your name
+            <input id="customerName" type="text" required>
           </label>
-          <label for="customerPhone">
-            Mobile number
-            <input id="customerPhone" type="tel" autocomplete="tel" placeholder="09XX XXX XXXX" required>
+          <label for="customerPhone">Mobile number
+            <input id="customerPhone" type="tel" placeholder="09XX XXX XXXX" required>
           </label>
-          <label for="pickupTime">
-            Pickup date and time
+          <label for="pickupTime">Pickup date and time
             <input id="pickupTime" type="datetime-local" required>
           </label>
           <button class="btn" type="submit">Send pre-order</button>
-          <div class="status-msg" id="orderStatus" role="status"></div>
+          <p id="orderMsg"></p>
         </form>
       </div>
     </section>
-
     <section id="truck">
       <div class="container">
         <h2>Where’s the truck today?</h2>
-        <p class="section-subtitle">Our weekly stops. Schedules can change, so check here before you go.</p>
-
         <div class="today-banner">
           <span>Today we are at</span>
-          <strong id="todayLocation"></strong>
-          <span id="todayHours"></span>
+          <strong>Campus gate</strong>
+          <span>8:00 AM – 5:00 PM</span>
         </div>
-
-         <table>
+        <table>
           <thead>
-            <tr>
-              <th>Day</th>
-              <th>Stop</th>
-              <th>Hours</th>
-            </tr>
+            <tr><th>Day</th><th>Stop</th><th>Hours</th></tr>
           </thead>
-          <tbody id="scheduleTableBody"></tbody>
+          <tbody>
+            <tr><td>Monday</td><td>Campus gate</td><td>8:00 AM - 5:00 PM</td></tr>
+            <tr><td>Tuesday</td><td>Public market entrance</td><td>8:00 AM - 5:00 PM</td></tr>
+            <tr><td>Wednesday</td><td>Campus gate</td><td>8:00 AM - 5:00 PM</td></tr>
+            <tr><td>Thursday</td><td>Town plaza</td><td>8:00 AM - 5:00 PM</td></tr>
+            <tr><td>Friday</td><td>Campus gate</td><td>8:00 AM - 5:00 PM</td></tr>
+            <tr><td>Saturday</td><td>Weekend market</td><td>8:00 AM - 5:00 PM</td></tr>
+            <tr><td>Sunday</td><td>Events and catering</td><td>By Booking</td></tr>
+          </tbody>
         </table>
       </div>
     </section>
-
     <section class="gallery-section" id="gallery">
       <div class="container">
         <h2>Fresh off the griddle</h2>
-        <p class="section-subtitle">A few of the stacks that leave the truck every day.</p>
         <div class="polaroid-grid">
-          <figure class="polaroid">
-            <img src="image/asda.jpeg" alt="Ube pancakes" loading="lazy">
-            <figcaption>Ube-Cheese</figcaption>
-          </figure>
-          <figure class="polaroid">
-            <img src="image/Corn-Pancakes-4.jpg" alt="Sweet corn pancakes" loading="lazy">
-            <figcaption>Sweet Corn</figcaption>
-          </figure>
-          <figure class="polaroid">
-            <img src="image/Mango-Pancakes-Recipe-Featured.jpg" alt="Mango cream pancakes" loading="lazy">
-            <figcaption>Mango Cream</figcaption>
-          </figure>
-          <figure class="polaroid">
-            <img src="image/images.jpg" alt="Banana chocolate pancakes" loading="lazy">
-            <figcaption>Banana-Choco</figcaption>
-          </figure>
-          <figure class="polaroid">
-            <img src="image/Classic-Buttermilk-Pancakes-WEB-21.jpg" alt="Classic buttermilk pancakes" loading="lazy">
-            <figcaption>Classic Stack</figcaption>
-          </figure>
+          <figure class="polaroid"><img src="image/asda.jpeg" alt="Ube pancakes"><figcaption>Ube-Cheese</figcaption></figure>
+          <figure class="polaroid"><img src="image/Corn-Pancakes-4.jpg" alt="Sweet corn pancakes"><figcaption>Sweet Corn</figcaption></figure>
+          <figure class="polaroid"><img src="image/Mango-Pancakes-Recipe-Featured.jpg" alt="Mango cream pancakes"><figcaption>Mango Cream</figcaption></figure>
+          <figure class="polaroid"><img src="image/images.jpg" alt="Banana chocolate pancakes"><figcaption>Banana-Choco</figcaption></figure>
+          <figure class="polaroid"><img src="image/Classic-Buttermilk-Pancakes-WEB-21.jpg" alt="Classic buttermilk pancakes"><figcaption>Classic Stack</figcaption></figure>
         </div>
       </div>
     </section>
-
     <section id="reviews">
       <div class="container">
         <h2>What customers say</h2>
-        <p class="section-subtitle">Early words from the people in line.</p>
         <div class="reviews-grid">
-          <blockquote>
-            <p>The Ube-Cheese stack is my after-class treat. Hot, soft, and not too sweet.</p>
-            <footer>Mika, college student</footer>
-          </blockquote>
-          <blockquote>
-            <p>I pre-ordered for the whole office and everything was ready when I got there.</p>
-            <footer>Mr. Santos, office worker</footer>
-          </blockquote>
-          <blockquote>
-            <p>They catered our school program, and the kids asked for more Sweet Corn pancakes.</p>
-            <footer>Ma’am Dela Cruz, teacher</footer>
-          </blockquote>
+          <blockquote><p>Hot, soft, and not too sweet.</p><footer>Mika</footer></blockquote>
+          <blockquote><p>Ready on time for our office.</p><footer>Mr. Santos</footer></blockquote>
+          <blockquote><p>Kids loved the Sweet Corn stack.</p><footer>Ma’am Dela Cruz</footer></blockquote>
         </div>
       </div>
     </section>
-
     <section class="about-section" id="about">
-      <div class="container two-columns">
-        <div>
-          <h2>About us</h2>
-          <p>Luke’s Pancake is a food truck that moves between schools, markets, and community events in Bukidnon. We serve warm, affordable, freshly made pancakes with a local twist.</p>
-          <p>Our Sweet Corn pancake is a nod to Bukidnon’s corn-growing heritage, and every stack is cooked only after you order it.</p>
-        </div>
-        <div class="catering-card">
-          <h3>Planning an event?</h3>
-          <p>We cater school programs, birthdays, and fairs. Tell us the date, place, and number of guests.</p>
-          <a class="btn btn-purple" href="#contact">Ask about catering</a>
-        </div>
+      <div class="container">
+        <h2>About us</h2>
+        <p>Food truck serving made-to-order pancakes across Bukidnon.</p>
       </div>
     </section>
-
     <section class="contact-section" id="contact">
       <div class="container two-columns">
         <div>
           <h2>Contact</h2>
-          <p class="section-subtitle">Questions, events, or bulk orders? Send a message here or find us on social media.</p>
           <div class="social-links">
             <a class="btn btn-purple" href="https://m.me/" target="_blank" rel="noopener">Open Messenger</a>
             <a class="btn" href="https://facebook.com/" target="_blank" rel="noopener">Facebook page</a>
           </div>
         </div>
-
-        <form id="contactForm" novalidate>
-          <label for="contactName">
-            Name
-            <input id="contactName" type="text" autocomplete="name" required>
+        <form id="contactForm">
+          <label for="contactName">Name
+            <input id="contactName" type="text" required>
           </label>
-          <label for="contactInfo">
-            Email or mobile number
+          <label for="contactInfo">Email or mobile number
             <input id="contactInfo" type="text" required>
           </label>
-          <label for="contactMessage">
-            Message
-            <textarea id="contactMessage" rows="4" placeholder="Event date, place, and number of guests" required></textarea>
+          <label for="contactMessage">Message
+            <textarea id="contactMessage" rows="4" required></textarea>
           </label>
           <button class="btn btn-purple" type="submit">Send inquiry</button>
-          <div class="status-msg" id="contactStatus" role="status"></div>
+          <p id="contactMsg"></p>
         </form>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    © <span id="currentYear"></span> Luke’s Pancake. A fictional business for a class project, Bukidnon, Philippines.
-  </footer>
-
   <script>
-    const weeklySchedule = [
-      ["Monday", "Campus gate", "3:00 – 7:00 PM"],
-      ["Tuesday", "Public market entrance", "4:00 – 8:00 PM"],
-      ["Wednesday", "Campus gate", "3:00 – 7:00 PM"],
-      ["Thursday", "Town plaza", "4:00 – 9:00 PM"],
-      ["Friday", "Campus gate", "3:00 – 8:00 PM"],
-      ["Saturday", "Weekend market", "8:00 AM – 1:00 PM"],
-      ["Sunday", "Events and catering", "By booking"]
-    ];
+    const cart = {};
+    const list = document.getElementById("orderList");
+    const totalBox = document.getElementById("orderTotal");
 
-    let cart = {};
-
-    function showStatusMessage(elementId, statusType, messageText) {
-      const box = document.getElementById(elementId);
-      box.className = "status-msg " + statusType;
-      box.textContent = messageText;
+    function renderOrder() {
+      const names = Object.keys(cart);
+      let total = 0;
+      if (names.length === 0) {
+        list.innerHTML = "<li><span>No items added</span><span>₱0</span></li>";
+        totalBox.textContent = "₱0";
+        return;
+      }
+      list.innerHTML = names.map(name => {
+        const sub = cart[name].price * cart[name].qty;
+        total += sub;
+        return `<li><span>${name} x${cart[name].qty}</span><span>₱${sub}</span></li>`;
+      }).join("");
+      totalBox.textContent = "₱" + total;
     }
 
-    const todayIndex = (new Date().getDay() + 6) % 7;
-
-    const tableBody = document.getElementById("scheduleTableBody");
-    tableBody.innerHTML = weeklySchedule.map(function (row, index) {
-      const highlightClass = (index === todayIndex) ? ' class="today-row"' : '';
-      return '<tr' + highlightClass + '>' +
-               '<td>' + row[0] + '</td>' +
-               '<td>' + row[1] + '</td>' +
-               '<td>' + row[2] + '</td>' +
-             '</tr>';
-    }).join("");
-
-    document.getElementById("todayLocation").textContent = weeklySchedule[todayIndex][1];
-    document.getElementById("todayHours").textContent = weeklySchedule[todayIndex][2];
-
-    function updateCartDisplay() {
-      const cartList = document.getElementById("cartList");
-      const itemNames = Object.keys(cart);
-      let totalPrice = 0;
-
-      cartList.innerHTML = "";
-
-      if (itemNames.length === 0) {
-        cartList.innerHTML = "<li>No items yet. Add pancakes from the menu.</li>";
-      } else {
-        itemNames.forEach(function (name) {
-          const item = cart[name];
-          const subtotal = item.price * item.qty;
-          totalPrice += subtotal;
-
-          const listItem = document.createElement("li");
-          const labelSpan = document.createElement("span");
-          const priceSpan = document.createElement("span");
-
-          labelSpan.textContent = name + " x" + item.qty;
-          priceSpan.textContent = "₱" + subtotal;
-
-          listItem.appendChild(labelSpan);
-          listItem.appendChild(priceSpan);
-          cartList.appendChild(listItem);
-        });
-      }
-
-      document.getElementById("cartTotal").textContent = "₱" + totalPrice;
-    }
-
-    const addButtons = document.querySelectorAll("[data-name]");
-    addButtons.forEach(function (button) {
-      button.addEventListener("click", function () {
-        const itemName = button.getAttribute("data-name");
-        const itemPrice = Number(button.getAttribute("data-price"));
-
-        if (!cart[itemName]) {
-          cart[itemName] = { price: itemPrice, qty: 0 };
-        }
-        cart[itemName].qty += 1;
-        updateCartDisplay();
-      });
+    document.querySelectorAll(".add-item").forEach(btn => {
+      btn.onclick = () => {
+        const name = btn.dataset.name;
+        const price = Number(btn.dataset.price);
+        cart[name] = cart[name] ? { price, qty: cart[name].qty + 1 } : { price, qty: 1 };
+        renderOrder();
+      };
     });
 
-    document.getElementById("clearCartBtn").addEventListener("click", function () {
-      cart = {};
-      updateCartDisplay();
-    });
+    document.getElementById("clearOrder").onclick = () => {
+      Object.keys(cart).forEach(k => delete cart[k]);
+      renderOrder();
+    };
 
-    document.getElementById("orderForm").addEventListener("submit", function (event) {
-      event.preventDefault();
+    document.getElementById("orderForm").onsubmit = e => {
+      e.preventDefault();
+      document.getElementById("orderMsg").textContent = "Pre-order sent! Total: " + totalBox.textContent;
+    };
 
-      const name = document.getElementById("customerName").value.trim();
-      const phone = document.getElementById("customerPhone").value.trim();
-      const time = document.getElementById("pickupTime").value;
-      const totalText = document.getElementById("cartTotal").textContent;
-
-      if (Object.keys(cart).length === 0) {
-        return showStatusMessage("orderStatus", "error", "Add at least one item to your order.");
-      }
-      if (!name) {
-        return showStatusMessage("orderStatus", "error", "Enter your name.");
-      }
-      if (!/^[0-9+\s-]{7,}$/.test(phone)) {
-        return showStatusMessage("orderStatus", "error", "Enter a valid mobile number.");
-      }
-      if (!time) {
-        return showStatusMessage("orderStatus", "error", "Choose a pickup date and time.");
-      }
-      if (new Date(time) < new Date()) {
-        return showStatusMessage("orderStatus", "error", "Pickup time must be in the future.");
-      }
-
-      showStatusMessage("orderStatus", "success", "Thanks, " + name + "! Your pre-order of " + totalText + " was received. We will confirm by message.");
-      cart = {};
-      updateCartDisplay();
-      this.reset();
-    });
-
-    document.getElementById("contactForm").addEventListener("submit", function (event) {
-      event.preventDefault();
-
-      const name = document.getElementById("contactName").value.trim();
-      const contact = document.getElementById("contactInfo").value.trim();
-      const message = document.getElementById("contactMessage").value.trim();
-
-      if (!name || !contact || !message) {
-        return showStatusMessage("contactStatus", "error", "Fill in all the fields.");
-      }
-
-      showStatusMessage("contactStatus", "success", "Message sent. We will reply soon.");
-      this.reset();
-    });
-
-    document.getElementById("currentYear").textContent = new Date().getFullYear();
-    updateCartDisplay();
+    document.getElementById("contactForm").onsubmit = e => {
+      e.preventDefault();
+      document.getElementById("contactMsg").textContent = "Inquiry sent! We will message you soon.";
+      e.target.reset();
+    };
   </script>
 </body>
 </html>
-
-
-
-
-
